@@ -108,6 +108,12 @@ permalink: /notes/
 
 启用后，推送到 `main` 的文档变更会触发构建。只改本地文件不会更新线上页面。
 
+## 博客项目卡片的首页预览
+
+推送 `docs/` 的改动后，GitHub Actions 的 **Refresh PyGit preview** 会等待线上首页的 `pygit-revision` 与本次提交一致。Chrome 加载完字体和图片后，截取 1200 × 750 的首屏。图片有变化时，工作流只更新 `project-preview` 分支的 `homepage.jpg`。博客直接引用这张图，无需重新构建。
+
+截图失败会保留上次的图片。确认 Pages 已发布后，可以在 **Actions → Refresh PyGit preview → Run workflow** 选择 `main`，重新截取当前线上首页。图片缓存可能需要几分钟才会刷新。
+
 ## 本地预览（可选）
 
 只编辑 Markdown 不需要安装 Ruby。本地预览完整主题时，可以使用 Ruby 3.3 和 Bundler。从项目根目录运行以下命令。
