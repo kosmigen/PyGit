@@ -1,11 +1,34 @@
-# 首页章节目录和文章上下篇共用这份列表，顺序由上到下。
-# 新增文章后，只需在这里加入标题、页面地址与简介。
-- title: 使用说明
+# 列表顺序决定首页目录和各篇的 Previous / Next。
+- title: 试用 PyGit
   url: /guide/
-  description: 从初始化仓库开始，动手暂存文件和目录。
-- title: 实现原理
+  description: 在临时目录暂存两个文件，看看改过的内容有没有进索引。
+- title: 命令行与 init
   url: /internals/
-  description: 理解 Blob 对象、内容寻址与暂存区索引。
+  description: 跟着 main.py 找到仓库根目录，读懂刚创建的 HEAD。
+- title: add 与 Blob
+  url: /add/
+  description: 从对象库读回文件，验证两条路径为什么只占一个对象。
+- title: 从索引生成 Tree
+  url: /tree/
+  description: 拆开带子目录的路径，从最深一层往上写树，再把条目读回来。
+- title: commit 与分支引用
+  url: /commit/
+  description: 保存根树和父提交，比较连续两次提交后分支文件里的值。
+- title: checkout 切换分支
+  url: /checkout/
+  description: 对照两棵树，找出要恢复的文件和不能覆盖的本地改动。
+- title: branch 管理分支
+  url: /branch/
+  description: 列出、新建和删除分支，区分创建分支与切换分支。
+- title: log 查看历史
+  url: /log/
+  description: 从当前分支出发，沿着第一条父引用逐条打印提交。
+- title: status 查看改动
+  url: /status/
+  description: 在页面里试着改文件，看同一路径为什么会同时出现两次。
+- title: 用两个分支验收
+  url: /practice/
+  description: 跑一遍完整流程，核对两次提交的文件、历史和工作区。
 - title: 编辑与发布文档
   url: /editing/
-  description: 编写 Markdown、添加章节并更新文档网站。
+  description: 修改章节、预览网站并发布到 GitHub Pages。

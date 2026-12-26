@@ -5,6 +5,10 @@ lang: zh-CN
 theme: jekyll-theme-minimal
 show_downloads: false
 
+tutorial:
+  url: "https://www.youtube.com/watch?v=g2cfjDENSyw"
+  code: "https://github.com/RivaanRanawat/git-clone-python/blob/05545169e62b66cd5d16cf4028e1d4d32f201695/main.py"
+
 # 左侧的系列介绍组件。文案和阅读入口都可以在这里直接修改。
 series:
   title: Build Your Own X From Scratch

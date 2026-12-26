@@ -1,7 +1,7 @@
 <ul class="chapter-list">
   {% for chapter in site.data.chapters %}
   <li>
-    <a href="{{ chapter.url | relative_url | escape }}">Part {{ forloop.index }} - {{ chapter.title | escape }}</a>
+    <a class="chapter-link" href="{{ chapter.url | relative_url | escape }}" title="{{ chapter.description | escape }}">Part {{ forloop.index }} - {{ chapter.title | escape }}</a>
   </li>
   {% endfor %}
 </ul>

@@ -1,0 +1,26 @@
+<figure class="status-lab" data-status-lab hidden>
+  <figcaption>
+    <code>hello.txt</code>
+    <label>起点
+      <select data-start>
+        <option value="edited">暂存后又修改</option>
+        <option value="new">刚创建文件</option>
+        <option value="clean">刚提交完成</option>
+      </select>
+    </label>
+  </figcaption>
+  <dl class="versions">
+    <div><dt>最近提交</dt><dd data-head></dd></div>
+    <div><dt>暂存区</dt><dd data-index></dd></div>
+    <div><dt>工作区</dt><dd data-work></dd></div>
+  </dl>
+  <div class="lab-actions">
+    <button type="button" data-edit>修改</button>
+    <button type="button" data-add>add</button>
+    <button type="button" data-commit>commit</button>
+    <button type="button" data-remove>移走文件</button>
+    <button type="button" data-reset>重来</button>
+  </div>
+  <output aria-live="polite" aria-atomic="true"></output>
+</figure>
+<script src="{{ '/assets/js/status-lab.js' | relative_url }}" defer></script>
