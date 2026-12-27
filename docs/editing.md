@@ -110,7 +110,9 @@ permalink: /notes/
 
 ## 博客项目卡片的首页预览
 
-推送 `docs/` 的改动后，GitHub Actions 的 **Refresh PyGit preview** 会等待线上首页的 `pygit-revision` 与本次提交一致。Chrome 加载完字体和图片后，截取 1200 × 750 的首屏。图片有变化时，工作流只更新 `project-preview` 分支的 `homepage.jpg`。博客直接引用这张图，无需重新构建。
+推送 `docs/` 的改动后，**Refresh PyGit preview** 会调用[通用截图流程](https://github.com/kosmigen/PureLearning/blob/main/.github/workflows/project-preview.yml)。PyGit 的参数在 `.github/workflows/project-preview.yml` 中。修改首页布局时，请保留 `pygit-revision` 版本标记，并确保 `ready_selector` 仍能找到正文标题。
+
+线上版本与本次提交一致后，Chrome 加载字体和图片，截取 1200 × 750 的首屏。图片有变化时，工作流只更新 `project-preview` 分支的 `homepage.jpg`。博客直接引用这张图，无需重新构建。
 
 截图失败会保留上次的图片。确认 Pages 已发布后，可以在 **Actions → Refresh PyGit preview → Run workflow** 选择 `main`，重新截取当前线上首页。图片缓存可能需要几分钟才会刷新。
 
